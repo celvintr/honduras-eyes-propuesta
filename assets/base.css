@@ -17,5 +17,8 @@ button{cursor:pointer}
 .lens .seg{cursor:pointer}.lens .seg path.arc{transition:transform .25s;transform-origin:200px 200px}
 .lens .seg:hover path.arc,.lens .seg.on path.arc{transform:scale(1.045)}
 .lens text{font:700 17px Bricolage,sans-serif;pointer-events:none}
-.lens .seg:focus-visible{outline:none}.lens .seg:focus-visible path.arc{stroke:var(--ink);stroke-width:4}
+.lens .seg,.lens .seg:focus-visible{outline:none}.lens path.arc{stroke:#fff;stroke-width:4;stroke-linejoin:round}.lens .seg:focus-visible path.arc{stroke:var(--ink);stroke-width:4}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+.viva .rot{animation:giro 9s linear infinite}.viva .nubes{animation:deriva 26s ease-in-out infinite alternate}.viva .ola{animation:ola 4s ease-in-out infinite alternate}.viva .barco{animation:ola 3s ease-in-out infinite alternate}.entra{animation:entra .5s ease-out}
+@keyframes giro{to{transform:rotate(360deg)}}@keyframes deriva{from{transform:translateX(-14px)}to{transform:translateX(34px)}}@keyframes ola{from{transform:translateY(-2px)}to{transform:translateY(3px)}}@keyframes entra{from{opacity:0}}
